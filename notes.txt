@@ -1,0 +1,1 @@
+LangGraph agents do not have built-in memory like old initialize_agent, so we must add memory manually in the prompt.
